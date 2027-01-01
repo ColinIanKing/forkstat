@@ -1,3 +1,11 @@
+forkstat (0.04.01-1) unstable; urgency=medium
+
+  * Makefile: bump version
+  * debian/control: update standards version to 4.7.4.1
+  * update copyright year
+
+ -- Colin Ian King <colin.i.king@gmail.com>  Fri, 1 Jan 2027 13:13:28 +0000
+
 forkstat (0.04.00-1) unstable; urgency=medium
 
   * Makefile: bump version
